@@ -25,6 +25,8 @@ INSTALLED_APPS = [
     'products',
     'orders',
     'payments',
+    'wishlist',
+    'dashboard',
 ]
 
 MIDDLEWARE = [
